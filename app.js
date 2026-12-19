@@ -57,9 +57,9 @@ Object.assign(M.fr,{tm_empty:"Les premières réalisations apparaîtront ici dè
 Object.assign(M.nl,{tm_empty:"De eerste realisaties verschijnen hier zodra ze gecontroleerd zijn. Deel de uwe!",tm_ok:"Bedankt! Uw getuigenis wordt gepubliceerd na controle door de beheerder.",e_tm:"Vul titel, gemeente en getuigenis (minstens 20 tekens) in, voeg minstens één foto na toe en vink het vakje aan.",tm_pending:"Wacht op controle",tm_pub:"Gepubliceerd",tm_ref:"Niet gepubliceerd",tm_publish:"Publiceren",tm_refuse:"Weigeren",tm_remove:"Uit de etalage halen",tm_before:"Vóór",tm_after:"Na",rc:"Klant",rp:"Aannemer",tm_adm_empty:"Geen getuigenissen te valideren.",tm_mine:"Mijn getuigenissen",by:"door",tm_photos:"Foto's verzenden…"});
 const TROLE=[["client","Client – j'ai fait réaliser des travaux","Klant – ik liet werken uitvoeren"],["pro","Entrepreneur – j'ai réalisé ce chantier","Aannemer – ik voerde deze werf uit"]];
 /* ===== Textes ajoutés pour la version publique ===== */
-Object.assign(T.nl,{login:"Aanmelden",auth_h:"Aanmelden",auth_lead:"U ontvangt een code per sms. Geen wachtwoord nodig.",auth_phone:"Uw gsm-nummer",auth_send:"Code ontvangen",auth_code:"Code ontvangen per sms",auth_verify:"Bevestigen",auth_back:"Ander nummer",p_role:"U bent",p_client:"Particulier of klant",p_pro:"Aannemer",p_terms:"Ik aanvaard de gebruiksvoorwaarden en het privacybeleid van MLS Develop.",p_save:"Mijn account aanmaken",sold_h:"Laatst verkochte contacten",pay_note:"Veilige betaling met kaart of Bancontact via Stripe. Het contact van de klant verschijnt zodra de betaling bevestigd is. Is de werf al volzet, dan wordt u automatisch terugbetaald.",foot:"MLS Develop – platform dat klanten en aannemers voor bouw- en renovatiewerken met elkaar in contact brengt."});
-Object.assign(M.fr,{login:"Se connecter",logout:"Se déconnecter",e_cfg:"Le site n'est pas encore configuré. Réessayez plus tard.",e_phone:"Entrez un numéro valide, par exemple +32 470 12 34 56.",e_code:"Code incorrect ou expiré. Réessayez.",code_sent:"Code envoyé par SMS.",e_sms:"Le SMS n'a pas pu être envoyé. Vérifiez le numéro.",e_prof:"Indiquez votre nom et acceptez les conditions.",need_login:"Connectez-vous pour continuer : vous recevrez un code par SMS.",paid_ok:"Paiement reçu. Le contact du client apparaît ci-dessous dans quelques secondes.",paid_cancel:"Paiement annulé. Rien n'a été débité.",e_full:"Ce chantier est déjà complet.",e_closed:"Ce chantier n'est plus disponible.",e_dup:"Vous avez déjà ce contact.",e_pay:"Le paiement n'a pas pu démarrer. Réessayez.",k_avail:"Chantiers disponibles",sold_empty:"Aucun contact vendu pour l'instant.",st_client_new:"En cours de vérification",unpub_done:"Retiré de la vitrine.",ai_off:"L'aperçu IA n'est pas encore activé.",conv_you:"Vous"});
-Object.assign(M.nl,{login:"Aanmelden",logout:"Afmelden",e_cfg:"De site is nog niet geconfigureerd. Probeer later opnieuw.",e_phone:"Geef een geldig nummer in, bv. +32 470 12 34 56.",e_code:"Code fout of verlopen. Probeer opnieuw.",code_sent:"Code verzonden per sms.",e_sms:"De sms kon niet worden verzonden. Controleer het nummer.",e_prof:"Vul uw naam in en aanvaard de voorwaarden.",need_login:"Meld u aan om verder te gaan: u ontvangt een code per sms.",paid_ok:"Betaling ontvangen. Het contact van de klant verschijnt hieronder binnen enkele seconden.",paid_cancel:"Betaling geannuleerd. Er werd niets aangerekend.",e_full:"Deze werf is al volzet.",e_closed:"Deze werf is niet meer beschikbaar.",e_dup:"U hebt dit contact al.",e_pay:"De betaling kon niet starten. Probeer opnieuw.",k_avail:"Beschikbare werven",sold_empty:"Nog geen contacten verkocht.",st_client_new:"Wordt gecontroleerd",unpub_done:"Uit de etalage gehaald.",ai_off:"Het AI-voorbeeld is nog niet geactiveerd.",conv_you:"U"});
+Object.assign(T.nl,{login:"Aanmelden",auth_h:"Aanmelden",auth_lead:"U ontvangt een code per e-mail. Geen wachtwoord nodig.",auth_email:"Uw e-mailadres",auth_send:"Code ontvangen",auth_code:"Code ontvangen per e-mail",auth_verify:"Bevestigen",auth_back:"Ander adres",p_role:"U bent",p_client:"Particulier of klant",p_pro:"Aannemer",p_terms:"Ik aanvaard de gebruiksvoorwaarden en het privacybeleid van MLS Develop.",p_save:"Mijn account aanmaken",sold_h:"Laatst verkochte contacten",pay_note:"Veilige betaling met kaart of Bancontact via Stripe. Het contact van de klant verschijnt zodra de betaling bevestigd is. Is de werf al volzet, dan wordt u automatisch terugbetaald.",foot:"MLS Develop – platform dat klanten en aannemers voor bouw- en renovatiewerken met elkaar in contact brengt."});
+Object.assign(M.fr,{login:"Se connecter",logout:"Se déconnecter",e_cfg:"Le site n'est pas encore configuré. Réessayez plus tard.",e_phone:"Entrez un numéro valide, par exemple +32 470 12 34 56.",e_code:"Code incorrect ou expiré. Réessayez.",code_sent:"Code envoyé par e-mail. Regardez aussi dans les spams.",e_sms:"L'e-mail n'a pas pu être envoyé. Vérifiez l'adresse ou réessayez dans une minute.",e_email:"Entrez une adresse e-mail valide.",e_prof:"Indiquez votre nom, un téléphone valide et acceptez les conditions.",need_login:"Connectez-vous pour continuer : vous recevrez un code par e-mail.",paid_ok:"Paiement reçu. Le contact du client apparaît ci-dessous dans quelques secondes.",paid_cancel:"Paiement annulé. Rien n'a été débité.",e_full:"Ce chantier est déjà complet.",e_closed:"Ce chantier n'est plus disponible.",e_dup:"Vous avez déjà ce contact.",e_pay:"Le paiement n'a pas pu démarrer. Réessayez.",k_avail:"Chantiers disponibles",sold_empty:"Aucun contact vendu pour l'instant.",st_client_new:"En cours de vérification",unpub_done:"Retiré de la vitrine.",ai_off:"L'aperçu IA n'est pas encore activé.",conv_you:"Vous"});
+Object.assign(M.nl,{login:"Aanmelden",logout:"Afmelden",e_cfg:"De site is nog niet geconfigureerd. Probeer later opnieuw.",e_phone:"Geef een geldig nummer in, bv. +32 470 12 34 56.",e_code:"Code fout of verlopen. Probeer opnieuw.",code_sent:"Code verzonden per e-mail. Kijk ook in uw spam.",e_sms:"De e-mail kon niet worden verzonden. Controleer het adres of probeer binnen een minuut opnieuw.",e_email:"Geef een geldig e-mailadres in.",e_prof:"Vul uw naam en een geldig telefoonnummer in en aanvaard de voorwaarden.",need_login:"Meld u aan om verder te gaan: u ontvangt een code per e-mail.",paid_ok:"Betaling ontvangen. Het contact van de klant verschijnt hieronder binnen enkele seconden.",paid_cancel:"Betaling geannuleerd. Er werd niets aangerekend.",e_full:"Deze werf is al volzet.",e_closed:"Deze werf is niet meer beschikbaar.",e_dup:"U hebt dit contact al.",e_pay:"De betaling kon niet starten. Probeer opnieuw.",k_avail:"Beschikbare werven",sold_empty:"Nog geen contacten verkocht.",st_client_new:"Wordt gecontroleerd",unpub_done:"Uit de etalage gehaald.",ai_off:"Het AI-voorbeeld is nog niet geactiveerd.",conv_you:"U"});
 
 /* ===== Outils ===== */
 const $=s=>document.querySelector(s);
@@ -125,16 +125,16 @@ $("#lgFR").onclick=()=>{L="fr";try{localStorage.setItem("mls-lang",L)}catch(e){}
 $("#lgNL").onclick=()=>{L="nl";try{localStorage.setItem("mls-lang",L)}catch(e){}applyLang()};
 $("#f-pref").onchange=e=>e.target.dataset.touched=1;
 
-/* ===== Compte et connexion par SMS ===== */
+/* ===== Compte et connexion par code e-mail ===== */
 function renderAcct(){
   const b=$("#acctBtn");b.textContent=user?m("logout"):m("login");
   $("#navAdmin").hidden=!isAdmin;$("#gestion").hidden=!isAdmin;
 }
 function authMsg(kind,t){const b=$("#authMsg");b.hidden=!t;b.className="msg "+kind;b.textContent=t||""}
-function showStep(s){for(const id of ["stepPhone","stepCode","stepProfile"])$("#"+id).hidden=id!==s}
+function showStep(s){for(const id of ["stepEmail","stepCode","stepProfile"])$("#"+id).hidden=id!==s}
 function openAuth(next){
   afterLogin=next||null;authMsg("",null);
-  if(user&&!profile){prefillProfile();showStep("stepProfile")}else showStep("stepPhone");
+  if(user&&!profile){prefillProfile();showStep("stepProfile")}else showStep("stepEmail");
   $("#authModal").hidden=false;setTimeout(()=>{const i=$("#authModal input:not([type=checkbox])");if(i&&!$("#authModal form:not([hidden]) input"))return;const f=$("#authModal form:not([hidden]) input");if(f)f.focus()},50);
 }
 function closeAuth(){$("#authModal").hidden=true}
@@ -144,19 +144,20 @@ document.addEventListener("keydown",e=>{if(e.key==="Escape"&&!$("#authModal").hi
 $("#acctBtn").onclick=async()=>{if(user){await sbc.auth.signOut();}else openAuth()};
 document.addEventListener("click",e=>{if(e.target.closest("[data-login]"))openAuth()});
 function normPhone(v){let p=String(v||"").replace(/[\s.\-\/()]/g,"");if(p.startsWith("00"))p="+"+p.slice(2);else if(p.startsWith("0"))p="+32"+p.slice(1);else if(/^32\d/.test(p))p="+"+p;return /^\+\d{8,15}$/.test(p)?p:null}
-let authPhone=null;
-$("#stepPhone").addEventListener("submit",async e=>{
-  e.preventDefault();const p=normPhone($("#a-phone").value);if(!p){authMsg("err",m("e_phone"));return}
+let authEmail=null;
+$("#stepEmail").addEventListener("submit",async e=>{
+  e.preventDefault();const em=$("#a-email").value.trim().toLowerCase();if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(em)){authMsg("err",m("e_email"));return}
+  if(!sbc){authMsg("err",m("e_cfg"));return}
   const b=$("#a-send");b.disabled=true;
-  const {error}=await sbc.auth.signInWithOtp({phone:p});b.disabled=false;
+  const {error}=await sbc.auth.signInWithOtp({email:em,options:{shouldCreateUser:true,emailRedirectTo:location.origin}});b.disabled=false;
   if(error){console.error(error);authMsg("err",m("e_sms"));return}
-  authPhone=p;authMsg("ok",m("code_sent"));showStep("stepCode");$("#a-code").focus();
+  authEmail=em;$("#a-code").value="";authMsg("ok",m("code_sent"));showStep("stepCode");$("#a-code").focus();
 });
-$("#a-back").onclick=()=>{authMsg("",null);showStep("stepPhone")};
+$("#a-back").onclick=()=>{authMsg("",null);showStep("stepEmail")};
 $("#stepCode").addEventListener("submit",async e=>{
-  e.preventDefault();const code=$("#a-code").value.trim();if(!/^\d{4,8}$/.test(code)){authMsg("err",m("e_code"));return}
+  e.preventDefault();const code=$("#a-code").value.trim();if(!/^\d{6,10}$/.test(code)){authMsg("err",m("e_code"));return}
   const b=$("#a-verify");b.disabled=true;
-  const {data,error}=await sbc.auth.verifyOtp({phone:authPhone,token:code,type:"sms"});b.disabled=false;
+  const {data,error}=await sbc.auth.verifyOtp({email:authEmail,token:code,type:"email"});b.disabled=false;
   if(error||!data.session){authMsg("err",m("e_code"));return}
   await setSession(data.session);authMsg("",null);
   if(!profile){prefillProfile();showStep("stepProfile")}else finishLogin();
@@ -164,13 +165,14 @@ $("#stepCode").addEventListener("submit",async e=>{
 function prefillProfile(){
   const it=mine[0];
   if(!$("#p-name").value)$("#p-name").value=$("#f-name").value||(it&&it.contact_name)||"";
-  if(!$("#p-email").value)$("#p-email").value=$("#f-email").value||"";
+  if(!$("#p-phone").value)$("#p-phone").value=$("#f-phone").value||(it&&it.contact_phone)||"";
 }
 $("#stepProfile").addEventListener("submit",async e=>{
   e.preventDefault();const name=$("#p-name").value.trim();
-  if(!name||!$("#p-terms").checked){authMsg("err",m("e_prof"));return}
+  const ph=normPhone($("#p-phone").value);
+  if(!name||!ph||!$("#p-terms").checked){authMsg("err",m("e_prof"));return}
   const b=$("#p-save");b.disabled=true;
-  const row={id:user.id,role:$("#p-role").value,full_name:name,email:$("#p-email").value.trim()||null,phone:user.phone?"+"+String(user.phone).replace(/^\+/,""):null,lang:L,terms_at:new Date().toISOString()};
+  const row={id:user.id,role:$("#p-role").value,full_name:name,email:user.email||null,phone:ph,lang:L,terms_at:new Date().toISOString()};
   const {error}=await sbc.from("profiles").insert(row);b.disabled=false;
   if(error){console.error(error);authMsg("err",m("e_save"));return}
   await setSession(session);finishLogin();

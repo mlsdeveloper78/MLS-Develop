@@ -381,18 +381,18 @@ img{max-width:100%}
   <div class="card modalbox">
     <button type="button" class="close" id="authClose" aria-label="Fermer">×</button>
     <h2 id="authTitle" data-t="auth_h">Connexion</h2>
-    <p class="note" data-t="auth_lead">Recevez un code par SMS. Pas de mot de passe à retenir.</p>
-    <form id="stepPhone" novalidate>
-      <label class="f"><span data-t="auth_phone">Votre numéro de GSM</span><input type="tel" id="a-phone" autocomplete="tel" placeholder="+32 470 12 34 56"></label>
+    <p class="note" data-t="auth_lead">Recevez un code par e-mail. Pas de mot de passe à retenir.</p>
+    <form id="stepEmail" novalidate>
+      <label class="f"><span data-t="auth_email">Votre adresse e-mail</span><input type="email" id="a-email" autocomplete="email" inputmode="email" placeholder="nom@exemple.be"></label>
       <button class="btn" id="a-send" type="submit" data-t="auth_send">Recevoir le code</button>
     </form>
     <form id="stepCode" novalidate hidden>
-      <label class="f"><span data-t="auth_code">Code reçu par SMS</span><input type="text" id="a-code" inputmode="numeric" autocomplete="one-time-code" maxlength="6"></label>
-      <div class="row"><button class="btn" id="a-verify" type="submit" data-t="auth_verify">Valider</button><button class="linkbtn" type="button" id="a-back" data-t="auth_back">Changer de numéro</button></div>
+      <label class="f"><span data-t="auth_code">Code reçu par e-mail</span><input type="text" id="a-code" inputmode="numeric" autocomplete="one-time-code" maxlength="10"></label>
+      <div class="row"><button class="btn" id="a-verify" type="submit" data-t="auth_verify">Valider</button><button class="linkbtn" type="button" id="a-back" data-t="auth_back">Changer d'adresse</button></div>
     </form>
     <form id="stepProfile" novalidate hidden>
       <label class="f"><span data-t="l_name">Nom et prénom</span><input type="text" id="p-name" autocomplete="name"></label>
-      <label class="f"><span data-t="l_email">E-mail</span><input type="email" id="p-email" autocomplete="email"></label>
+      <label class="f"><span data-t="l_phone">Téléphone</span><input type="tel" id="p-phone" autocomplete="tel" placeholder="+32 470 12 34 56"></label>
       <label class="f"><span data-t="p_role">Vous êtes</span><select id="p-role"><option value="client" data-t="p_client">Particulier ou client</option><option value="pro" data-t="p_pro">Entrepreneur</option></select></label>
       <label class="consent"><input type="checkbox" id="p-terms"><span data-t="p_terms">J'accepte les conditions d'utilisation et la politique de confidentialité de MLS Develop.</span></label>
       <button class="btn" id="p-save" type="submit" data-t="p_save">Créer mon compte</button>
