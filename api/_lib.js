@@ -6,12 +6,11 @@ const ANON_KEY = process.env.SUPABASE_ANON_KEY;
 async function sb(path, { method = 'GET', body } = {}) {
   const r = await fetch(`${SUPABASE_URL}/rest/v1/${path}`, {
     method,
-    headers: {
-      apikey: SERVICE_KEY,
-      Authorization: `Bearer ${SERVICE_KEY}`,
-      'Content-Type': 'application/json',
-      Prefer: 'return=representation'
-    },
+    headers: Object.assign(
+      { apikey: SERVICE_KEY, 'Content-Type': 'application/json', Prefer: 'return=representation' },
+      // Anciennes clés (JWT "eyJ…") : aussi en Authorization. Nouvelles clés "sb_secret_…" : apikey suffit.
+      String(SERVICE_KEY || '').startsWith('eyJ') ? { Authorization: `Bearer ${SERVICE_KEY}` } : {}
+    ),
     body: body ? JSON.stringify(body) : undefined
   });
   const text = await r.text();
