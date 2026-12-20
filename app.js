@@ -218,7 +218,7 @@ async function submitAnnonce(){
     const row={client_id:user.id,trades:[...document.querySelectorAll("#f-trades input:checked")].map(i=>i.value),title:v("#f-title"),description:v("#f-desc"),commune:v("#f-commune"),cp:v("#f-cp")||null,budget:$("#f-budget").value||null,delai:$("#f-delai").value||null,date_souhaitee:$("#f-date").value||null,photos:urls,viz:viz||null,lang:L,trad,contact_name:v("#f-name"),contact_phone:v("#f-phone")||null,contact_email:v("#f-email")||null,contact_pref:$("#f-pref").value};
     const {error}=await sbc.from("annonces").insert(row);if(error)throw error;
     $("#f").reset();photos=[];drawThumbs();viz=null;$("#vizOut").innerHTML="";$("#vizMsg").textContent="";$("#vizBtn").textContent=T[L].viz_btn||T.fr.viz_btn;applyLang();
-    say("ok",m("ok")+(warn?" "+warn:""));await loadMine();if(isAdmin)loadAdmin().catch(e=>console.error(e));
+    say("ok",m("ok")+(warn?" "+warn:""));location.href="/merci"+(warn?"?w=1":"");return;
   }catch(x){console.error(x);say("err",m("e_save"))}
   btn.disabled=false;
 }
