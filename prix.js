@@ -3,9 +3,8 @@
 (function(){"use strict";
 const P=[
  {id:"sdb",trade:"renovation",fr:"Salle de bain",nl:"Badkamer",m:["Surface de la salle de bain (m²)","Oppervlakte van de badkamer (m²)"],def:6,max:40,o:[
-  ["Simple et fonctionnelle","Eenvoudig en functioneel",1200,1700,6000,8500],
-  ["Rénovation complète standard","Volledige renovatie, standaard",1700,2500,8500,12500],
-  ["Haut de gamme","Luxe afwerking",2500,3500,12500,17500]]},
+  ["Matériaux standards","Standaard materialen",786,1100,3800,5300],
+  ["Matériaux haut de gamme","Luxe materialen",1100,1415,5300,6800]]},
  {id:"renov",trade:"renovation",fr:"Appartement ou maison",nl:"Appartement of huis",m:["Surface habitable (m²)","Bewoonbare oppervlakte (m²)"],def:80,max:600,o:[
   ["Rafraîchissement : peinture et sols","Opfrissing: schilderwerk en vloeren",300,600,0,0],
   ["Rénovation moyenne : cuisine, salle de bain, électricité","Gemiddelde renovatie: keuken, badkamer, elektriciteit",800,1400,0,0],
@@ -37,7 +36,7 @@ const S={
 fr:{h:"Combien coûteront vos travaux ?",lead:"Choisissez votre projet et voyez tout de suite une fourchette de prix. Sans inscription.",q1:"Votre projet",q2:"Ce que vous voulez faire",old:"Le logement a plus de 10 ans (TVA 6 %)",out:"Prix estimé, TVA {v} % comprise",ht:"Soit {a} à {b} hors TVA, fourniture et pose comprises.",bad:"Indiquez une surface entre 1 et {n} m².",go:"Recevoir mes devis gratuits",call:"Appeler le 0465 40 50 51",note:"Estimation indicative basée sur les prix du marché belge, sans valeur de devis. Le prix final dépend de l'état des lieux et des matériaux choisis : il est fixé par l'entrepreneur après une visite. Le taux de 6 % s'applique sous conditions.",ok:"Votre projet est déjà rempli. Ajoutez votre commune et vos coordonnées, et on vous rappelle.",t:"{p} : {o}",d:"{p} : {o}. Surface : {s} m². Estimation vue sur le simulateur : {a} à {b}, TVA {v} % comprise.",nav:"Prix",to:"à",cta:"Calculer mon prix"},
 nl:{h:"Hoeveel kosten uw werken?",lead:"Kies uw project en zie meteen een prijsvork. Zonder inschrijving.",q1:"Uw project",q2:"Wat u wilt laten doen",old:"De woning is ouder dan 10 jaar (6 % btw)",out:"Geschatte prijs, {v} % btw inbegrepen",ht:"Dat is {a} tot {b} exclusief btw, materiaal en plaatsing inbegrepen.",bad:"Vul een oppervlakte in tussen 1 en {n} m².",go:"Mijn gratis offertes ontvangen",call:"Bel 0465 40 50 51",note:"Indicatieve schatting op basis van Belgische marktprijzen, dit is geen offerte. De uiteindelijke prijs hangt af van de staat van de woning en de gekozen materialen: de aannemer bepaalt die na een bezoek. Het tarief van 6 % geldt onder voorwaarden.",ok:"Uw project is al ingevuld. Voeg uw gemeente en gegevens toe, en wij bellen u terug.",t:"{p}: {o}",d:"{p}: {o}. Oppervlakte: {s} m². Schatting van de simulator: {a} tot {b}, {v} % btw inbegrepen.",nav:"Prijzen",to:"tot",cta:"Mijn prijs berekenen"}};
 const $=s=>document.querySelector(s),fill=(t,o)=>t.replace(/\{(\w)\}/g,(x,k)=>o[k]);
-let cur=0,opt=1,sizes={},last=null;
+let cur=0,opt=0,sizes={},last=null;
 const nl=()=>document.documentElement.lang==="nl",tx=()=>nl()?S.nl:S.fr;
 const eur=n=>nl()?"€ "+n.toLocaleString("nl-BE"):n.toLocaleString("fr-BE")+" €";
 const round=n=>{const k=n<2000?50:n<20000?100:n<100000?500:1000;return Math.round(n/k)*k};
@@ -69,5 +68,5 @@ $("#px-go").addEventListener("click",()=>{
   $("#publier").scrollIntoView({block:"start"});$("#f-commune").focus({preventScroll:true});
 });
 new MutationObserver(texts).observe(document.documentElement,{attributes:true,attributeFilter:["lang"]});
-opt=1;texts();
+texts();
 })();
