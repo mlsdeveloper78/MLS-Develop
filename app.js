@@ -316,8 +316,6 @@ function renderPro(){
   }
   reg.hidden=true;body.hidden=false;
   const a=document.activeElement;if(a&&a.closest&&a.closest("#proList")&&a.tagName==="INPUT")return;
-  const spent=unl.reduce((s,u)=>s+(u.amount_cents||0),0)/100;
-  $("#proKpis").innerHTML=`<div><b>${leads.filter(l=>!l.mine&&l.taken<3).length}</b><span>${esc(m("k_avail"))}</span></div><div><b>${unl.length}</b><span>${esc(m("k_unl"))}</span></div><div><b>${esc(money(spent))}</b><span>${esc(m("k_spent"))}</span></div>`;
   const tf=$("#ptrade").value;const byId={};unl.forEach(u=>byId[u.annonce_id]=u);
   const cards=leads.filter(l=>!tf||(l.trades||[]).includes(tf)).map(l=>{
     const u=byId[l.id],t=textOf(l);let act="";
