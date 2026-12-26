@@ -52,6 +52,18 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .hero svg{width:100%;height:auto;display:block}
 .cta{display:flex;gap:10px;flex-wrap:wrap}
 @media(max-width:760px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.hero svg{max-height:260px}}
+/* simulateur */
+#prix .card{display:grid;gap:22px}
+#prix .chips span{padding-block:9px;line-height:1.35;border-radius:22px}
+#prix,#publier{scroll-margin-top:40px}@media(max-width:760px){#prix,#publier{scroll-margin-top:150px}}
+.px-q{border:0;padding:0;margin:0;min-width:0}.px-q legend{font-size:17px;margin-bottom:10px}
+.px-row{display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr);gap:14px 24px;align-items:end}
+.px-row .consent{align-items:center;min-height:48px;font-size:15px;color:var(--ink);cursor:pointer}
+#px-m2{width:100%;min-height:48px;padding:11px 13px;border:1.5px solid var(--line);border-radius:10px;background:var(--bg)}
+.px-out{background:var(--sand);border-radius:12px;padding:clamp(16px,2.4vw,24px)}
+.px-out p{margin:0}.px-out .n{font-family:Archivo,Inter,sans-serif;font-weight:800;font-size:clamp(27px,4.4vw,44px);line-height:1.15;color:var(--brick);margin:4px 0 6px}
+.px-out .h{color:var(--soft)}
+@media(max-width:620px){.px-row{grid-template-columns:minmax(0,1fr)}#prix .cta .btn{width:100%}}
 /* steps */
 .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:24px;margin-top:20px}
 .steps div{border-top:3px solid var(--brick);padding-top:14px}
@@ -164,6 +176,7 @@ img{max-width:100%}
 <header class="top band"><div class="wrap">
   <a class="logo" href="#publier"><svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><path d="M3 15 15 4l12 11v12H3z" fill="#fff"/><path d="M11 27v-8h8v8z" fill="#9cc0ec"/></svg>MLS <span>Develop</span></a>
   <nav>
+    <a href="#prix" data-px="nav">Prix</a>
     <a href="#publier" data-t="nav_pub">Publier</a>
     <a href="#mes" data-t="nav_mine">Mes annonces</a>
     <a href="#pro" data-t="nav_pro">Entrepreneurs</a>
@@ -181,7 +194,7 @@ img{max-width:100%}
     <a class="callbig" href="tel:+32465405051"><span data-t="call_l">Appelez-nous</span><strong>0465 40 50 51</strong></a>
     <p class="callp" data-t="call_p">Appelez-nous et expliquez votre projet : nous vous mettons en relation avec plusieurs entrepreneurs (3 maximum). Vous comparez les devis et vous choisissez vous-même le bon.</p>
     <p data-t="hero_p">Décrivez vos travaux en deux minutes. Nous étudions chaque demande et la confions à un professionnel adapté, à Bruxelles et alentours.</p>
-    <div class="cta"><a class="btn" href="#publier" data-t="cta">Publier mon annonce</a><a class="btn ghost" href="#mes" data-t="nav_mine">Mes annonces</a></div>
+    <div class="cta"><a class="btn" href="#publier" data-t="cta">Publier mon annonce</a><a class="btn ghost" href="#prix" data-px="cta">Calculer mon prix</a></div>
   </div>
   <svg viewBox="0 0 560 360" aria-hidden="true">
     <rect x="0" y="300" width="560" height="60" fill="#0f2a4a"/>
@@ -201,9 +214,27 @@ img{max-width:100%}
   </svg>
 </div></section>
 
+<section id="prix" class="band"><div class="wrap">
+  <h2 data-px="h">Combien coûteront vos travaux ?</h2>
+  <p class="lead" data-px="lead">Choisissez votre projet et voyez tout de suite une fourchette de prix. Sans inscription.</p>
+  <div class="card">
+    <fieldset class="px-q"><legend data-px="q1">Votre projet</legend><div class="chips" id="px-proj"></div></fieldset>
+    <fieldset class="px-q"><legend data-px="q2">Ce que vous voulez faire</legend><div class="chips" id="px-opt"></div></fieldset>
+    <div class="px-row">
+      <label class="f"><span id="px-ml">Surface (m²)</span><input type="number" id="px-m2" min="1" step="any" inputmode="decimal"></label>
+      <label class="consent"><input type="checkbox" id="px-old" checked><span data-px="old">Le logement a plus de 10 ans (TVA 6 %)</span></label>
+    </div>
+    <div id="px-err" class="msg err" role="alert" hidden></div>
+    <div class="px-out" id="px-res" aria-live="polite"><p id="px-lab"></p><p class="n" id="px-num"></p><p class="h" id="px-ht"></p></div>
+    <div class="cta"><button type="button" class="btn" id="px-go" data-px="go">Recevoir mes devis gratuits</button><a class="btn ghost" href="tel:+32465405051" data-px="call">Appeler le 0465 40 50 51</a></div>
+    <p class="note" data-px="note"></p>
+  </div>
+</div></section>
+
 <section id="publier" class="band formband"><div class="wrap">
   <h2 data-t="form_h">Publier une annonce</h2>
   <p class="lead" data-t="form_lead">Plus votre description est précise, plus vite nous trouvons le bon professionnel. Vous pouvez écrire en français ou en néerlandais : la traduction est automatique.</p>
+  <div id="px-ok" class="msg ok" style="margin-bottom:16px" data-px="ok" role="status" hidden></div>
   <div id="gate" class="msg info" hidden></div>
   <form id="f" class="card" novalidate>
     <fieldset>
@@ -412,5 +443,6 @@ img{max-width:100%}
 
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script>
 <script src="/app.js"></script>
+<script src="/prix.js"></script>
 </body>
 </html>
