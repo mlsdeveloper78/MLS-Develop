@@ -2,7 +2,7 @@
 /* Textes FR/NL et listes (repris du prototype) */
 const T={fr:{},nl:{
 nav_pub:"Publiceren",nav_mine:"Mijn advertenties",nav_admin:"Beheer",
-h1:"Uw werf verdient de juiste aannemer.",hero_p:"Beschrijf uw werken in twee minuten. Wij bekijken elke aanvraag en geven ze door aan een geschikte vakman, in Brussel en omgeving.",cta:"Mijn advertentie plaatsen",
+h1:"Uw werf verdient de juiste aannemer.",call_l:"Bel ons",call_p:"Bel ons en vertel over uw project: wij brengen u in contact met meerdere aannemers (maximaal 3). U vergelijkt de offertes en kiest zelf de juiste.",hero_p:"Beschrijf uw werken in twee minuten. Wij bekijken elke aanvraag en geven ze door aan een geschikte vakman, in Brussel en omgeving.",cta:"Mijn advertentie plaatsen",
 form_h:"Een advertentie plaatsen",form_lead:"Hoe nauwkeuriger uw beschrijving, hoe sneller we de juiste vakman vinden. U mag in het Frans of Nederlands schrijven: de vertaling gebeurt automatisch.",
 lg_work:"1. Uw werken",l_trades:"Soort werken (één of meer)",l_title:"Titel van de advertentie",p_title:"Bv.: Volledige renovatie van een badkamer",l_desc:"Beschrijving",s_desc:"Oppervlakte, huidige staat, gewenst resultaat, materialen…",
 lg_where:"2. Waar, wanneer, welk budget",l_commune:"Gemeente",l_cp:"Postcode",l_budget:"Geschat budget",l_delai:"Wanneer?",l_date:"Gewenste datum",s_opt:"Optioneel",

@@ -44,6 +44,10 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .hero p{font-size:18px;max-width:34em;color:var(--soft);margin:0 0 24px}
 .hero .txt{padding-bottom:clamp(28px,4vw,60px)}
 .hero .btn{background:var(--brick);color:#fff}.hero .btn:hover{background:var(--ink)}
+.callbig{display:inline-block;background:var(--ink);color:#fff;text-decoration:none;border-radius:10px;padding:14px 24px 16px;margin:0 0 14px}
+.callbig:hover{background:var(--brick);color:#fff}.callbig:focus-visible{outline:3px solid var(--brick);outline-offset:3px}
+.callbig span{display:block;font-size:17px;font-weight:600}.callbig strong{display:block;font-size:clamp(34px,5vw,52px);line-height:1.1;font-weight:800;white-space:nowrap}
+.hero p.callp{color:var(--ink);font-weight:600;margin-bottom:14px}
 .hero .btn.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--ink)}
 .hero svg{width:100%;height:auto;display:block}
 .cta{display:flex;gap:10px;flex-wrap:wrap}
@@ -174,6 +178,8 @@ img{max-width:100%}
 <section class="hero band"><div class="wrap">
   <div class="txt">
     <h1 data-t="h1">Votre chantier mérite le bon entrepreneur.</h1>
+    <a class="callbig" href="tel:+32465405051"><span data-t="call_l">Appelez-nous</span><strong>0465 40 50 51</strong></a>
+    <p class="callp" data-t="call_p">Appelez-nous et expliquez votre projet : nous vous mettons en relation avec plusieurs entrepreneurs (3 maximum). Vous comparez les devis et vous choisissez vous-même le bon.</p>
     <p data-t="hero_p">Décrivez vos travaux en deux minutes. Nous étudions chaque demande et la confions à un professionnel adapté, à Bruxelles et alentours.</p>
     <div class="cta"><a class="btn" href="#publier" data-t="cta">Publier mon annonce</a><a class="btn ghost" href="#mes" data-t="nav_mine">Mes annonces</a></div>
   </div>
